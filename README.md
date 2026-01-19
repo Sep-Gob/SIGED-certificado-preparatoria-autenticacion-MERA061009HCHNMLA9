@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-MERA061009HCHNMLA9
+MERA061009HCHNMLA9
